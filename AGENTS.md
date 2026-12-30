@@ -31,7 +31,7 @@ bpy.context.view_layer.update()
 ```
 
 - **Call `update_tag()`** after setting values from a script, or nothing moves.
-- **Keep the folders** listed under `open` in `asset.json` beside this one, or it has no materials.
+- **Keep the folders** listed under `open` in `asset.json` beside this one, or its parts and materials are missing.
 - Units are metres.
 
 ## What to rely on
@@ -43,6 +43,8 @@ bpy.context.view_layer.update()
 
 ## Known traps
 
+- **Everything is linked, not copied.** To change a part, change its own repository. Ready-made files here store only the shapes that no other file has.
+- **To use it inside something else,** link its collection and make a library override, with `collection.override_hierarchy_create(scene, view_layer, do_fully_editable=True)`. Changed settings are then kept. To hide it, set or drive **Shown** on its control object. Drivers added to its other pieces are lost when the file is saved.
 - **Things in a drawer don't move with it.** Parent them to that drawer's object.
 - **Drawers stop** 10 cm before their full depth, so a high number may do nothing on a shallow desk.
 - **In the ready-made files** the drawers are fixed. Move one with both of its `slide, drawer` pieces and its pull.

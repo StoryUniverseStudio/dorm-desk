@@ -1,43 +1,174 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-desk",
   "title": "Dorm desk",
   "description": "An adjustable university dorm desk for Blender, in oak with a laminate top and drawers that open.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-desk",
-  "tags": [
-    "2000s",
-    "bedroom",
-    "college",
-    "desk",
-    "dorm",
-    "drawer",
-    "furniture",
-    "modern",
-    "oak"
-  ],
+  "tags": ["2000s", "bedroom", "college", "desk", "dorm", "drawer", "furniture", "modern", "oak"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
-      "StoryUniverseStudio/laminate": "1.0.0",
-      "StoryUniverseStudio/powder-coat": "1.0.0",
-      "StoryUniverseStudio/wood-oak-varnished": "1.0.0"
-    },
-    "build": {
-      "StoryUniverseStudio/drawer": "1.0.0",
+      "StoryUniverseStudio/drawer": "1.1.0",
       "StoryUniverseStudio/drawer-slide": "1.0.0",
       "StoryUniverseStudio/laminate": "1.0.0",
       "StoryUniverseStudio/metal-bar": "1.0.2",
       "StoryUniverseStudio/metal-fastener": "1.0.3",
-      "StoryUniverseStudio/powder-coat": "1.0.0",
+      "StoryUniverseStudio/powder-coat": "1.1.0",
+      "StoryUniverseStudio/sawn-board": "1.0.0",
+      "StoryUniverseStudio/wood-oak-varnished": "1.0.0"
+    },
+    "build": {
+      "StoryUniverseStudio/drawer": "1.1.0",
+      "StoryUniverseStudio/drawer-slide": "1.0.0",
+      "StoryUniverseStudio/laminate": "1.0.0",
+      "StoryUniverseStudio/metal-bar": "1.0.2",
+      "StoryUniverseStudio/metal-fastener": "1.0.3",
+      "StoryUniverseStudio/powder-coat": "1.1.0",
       "StoryUniverseStudio/sawn-board": "1.0.0",
       "StoryUniverseStudio/wood-oak-varnished": "1.0.0"
     }
+  },
+  "interface": {
+    "offers": [
+      {
+        "name": "Dorm desk",
+        "kind": "collection",
+        "file": "Dorm desk.blend",
+        "settings": [
+          {
+            "name": "Width",
+            "type": "number",
+            "unit": "m",
+            "default": 1.067,
+            "min": 0.8,
+            "max": 1.6,
+            "description": "42 inches is the usual size"
+          },
+          {"name": "Depth", "type": "number", "unit": "m", "default": 0.61, "min": 0.45, "max": 0.8},
+          {"name": "Height", "type": "number", "unit": "m", "default": 0.762, "min": 0.66, "max": 0.85},
+          {
+            "name": "Drawer side",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "description": "0 puts the drawers on the left, 1 on the right"
+          },
+          {"name": "Drawers", "type": "integer", "default": 3, "min": 2, "max": 4, "description": "The bottom one is deeper"},
+          {
+            "name": "Drawer 1 open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.45,
+            "description": "Counted from the top"
+          },
+          {
+            "name": "Drawer 2 open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.45,
+            "description": "Counted from the top"
+          },
+          {
+            "name": "Drawer 3 open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.45,
+            "description": "Counted from the top"
+          },
+          {
+            "name": "Drawer 4 open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.45,
+            "description": "Counted from the top"
+          },
+          {"name": "Pencil drawer", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "The slim one over your knees"},
+          {"name": "Pencil drawer open", "type": "number", "unit": "m", "default": 0.0, "min": 0.0, "max": 0.45},
+          {
+            "name": "Pulls",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "description": "0 has grooves for your fingers, 1 has wire pulls"
+          },
+          {"name": "Wood colour", "type": "integer", "default": 0, "min": 0, "max": 2, "description": "0 light, 1 honey, 2 brown"},
+          {
+            "name": "Top finish",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 5,
+            "description": "0 light oak, 1 brown oak, 2 maple, 3 white, 4 grey, 5 black"
+          },
+          {
+            "name": "Wear",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.35,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Knocks and rubbed edges"
+          },
+          {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
+        ]
+      }
+    ],
+    "ready_made": [
+      {"file": "Dorm desk - Hero.blend", "level": "Hero", "items": [{"name": "Dorm desk", "size": [1.067, 0.61, 0.762]}]},
+      {"file": "Dorm desk - Standard.blend", "level": "Standard", "items": [{"name": "Dorm desk", "size": [1.067, 0.61, 0.762]}]},
+      {"file": "Dorm desk open - Hero.blend", "level": "Hero", "items": [{"name": "Dorm desk open", "size": [1.067, 0.8972, 0.762]}]},
+      {"file": "Dorm desk - Background.blend", "level": "Background", "items": [{"name": "Dorm desk", "size": [1.067, 0.61, 0.762]}]},
+      {"file": "Dorm desk narrow - Hero.blend", "level": "Hero", "items": [{"name": "Dorm desk narrow", "size": [0.914, 0.61, 0.762]}]},
+      {
+        "file": "Dorm desk open - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm desk open", "size": [1.067, 0.8972, 0.762]}]
+      },
+      {
+        "file": "Dorm desk narrow - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm desk narrow", "size": [0.914, 0.61, 0.762]}]
+      },
+      {
+        "file": "Dorm desk open - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm desk open", "size": [1.067, 0.8972, 0.762]}]
+      },
+      {
+        "file": "Dorm desk with pulls - Hero.blend",
+        "level": "Hero",
+        "items": [{"name": "Dorm desk with pulls", "size": [1.067, 0.6312, 0.762]}]
+      },
+      {
+        "file": "Dorm desk narrow - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm desk narrow", "size": [0.914, 0.61, 0.762]}]
+      },
+      {
+        "file": "Dorm desk with pulls - Standard.blend",
+        "level": "Standard",
+        "items": [{"name": "Dorm desk with pulls", "size": [1.067, 0.6311, 0.762]}]
+      },
+      {
+        "file": "Dorm desk with pulls - Background.blend",
+        "level": "Background",
+        "items": [{"name": "Dorm desk with pulls", "size": [1.067, 0.6311, 0.762]}]
+      }
+    ]
   }
 }
