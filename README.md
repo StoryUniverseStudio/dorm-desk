@@ -35,14 +35,14 @@ Open `Dorm desk.blend`, select the **Dorm desk** empty and change its custom pro
 | Setting | What it does | Range |
 |---|---|---|
 | Width, Depth, Height | The size | 0.80 to 1.60 m, 0.45 to 0.80 m, 0.66 to 0.85 m |
-| Drawer side | 0 is left, 1 is right | 0 or 1 |
+| Drawer side | Which side the drawers are on | Left or Right |
 | Drawers | Side drawers. The bottom one is deeper | 2 to 4 |
 | Drawer 1 open to Drawer 4 open | How far each one is out, counted from the top | 0 to 0.45 m |
-| Pencil drawer | 0 leaves out the slim one over your knees | 0 or 1 |
+| Pencil drawer | The slim one over your knees | On or Off |
 | Pencil drawer open | How far it's out | 0 to 0.45 m |
-| Pulls | 0 has sloped tops for your fingers, 1 has wire pulls | 0 or 1 |
-| Wood colour | Light, honey or brown | 0 to 2 |
-| Top finish | Light oak, brown oak, maple, white, grey or black | 0 to 5 |
+| Pulls | Sloped tops for your fingers, or wire pulls | Finger grooves or Wire pulls |
+| Wood colour | The frame and drawers | Light, Honey or Brown |
+| Top finish | The laminate on top | Light oak, Brown oak, Maple, White, Grey or Black |
 | Wear | Knocks and rubbed edges | 0 to 1 |
 
 - **There's no shelf unit** for the top.
@@ -110,6 +110,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.0:** settings such as Drawer side and Top finish now show their choices by name. Ready-made versions built from the recipe record how far each drawer can move. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Dorm desk.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable desk looks and works the same. The old files and scripts are in version 1.1.0
 - **1.1.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Settings can now be changed where it is linked into another file. New **Shown** setting, which hides everything. It looks the same as before
 - **1.0.0:** first version

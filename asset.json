@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-desk",
   "title": "Dorm desk",
   "description": "An adjustable university dorm desk for Blender, in oak with a laminate top and drawers that open.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-desk",
@@ -23,7 +23,7 @@
       "StoryUniverseStudio/wood-oak-varnished": "1.0.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.4.0",
+      "StoryUniverseStudio/asset-format": "1.6.0",
       "StoryUniverseStudio/drawer": "1.1.0",
       "StoryUniverseStudio/drawer-slide": "1.0.0",
       "StoryUniverseStudio/laminate": "1.0.0",
@@ -53,14 +53,7 @@
           },
           {"name": "Depth", "type": "number", "unit": "m", "default": 0.61, "min": 0.45, "max": 0.8},
           {"name": "Height", "type": "number", "unit": "m", "default": 0.762, "min": 0.66, "max": 0.85},
-          {
-            "name": "Drawer side",
-            "type": "integer",
-            "default": 0,
-            "min": 0,
-            "max": 1,
-            "description": "0 puts the drawers on the left, 1 on the right"
-          },
+          {"name": "Drawer side", "type": "integer", "default": 0, "min": 0, "max": 1, "choices": ["Left", "Right"]},
           {"name": "Drawers", "type": "integer", "default": 3, "min": 2, "max": 4, "description": "The bottom one is deeper"},
           {
             "name": "Drawer 1 open",
@@ -98,24 +91,25 @@
             "max": 0.45,
             "description": "Counted from the top"
           },
-          {"name": "Pencil drawer", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "The slim one over your knees"},
-          {"name": "Pencil drawer open", "type": "number", "unit": "m", "default": 0.0, "min": 0.0, "max": 0.45},
           {
-            "name": "Pulls",
+            "name": "Pencil drawer",
             "type": "integer",
-            "default": 0,
+            "default": 1,
             "min": 0,
             "max": 1,
-            "description": "0 has grooves for your fingers, 1 has wire pulls"
+            "choices": ["Off", "On"],
+            "description": "The slim one over your knees"
           },
-          {"name": "Wood colour", "type": "integer", "default": 0, "min": 0, "max": 2, "description": "0 light, 1 honey, 2 brown"},
+          {"name": "Pencil drawer open", "type": "number", "unit": "m", "default": 0.0, "min": 0.0, "max": 0.45},
+          {"name": "Pulls", "type": "integer", "default": 0, "min": 0, "max": 1, "choices": ["Finger grooves", "Wire pulls"]},
+          {"name": "Wood colour", "type": "integer", "default": 0, "min": 0, "max": 2, "choices": ["Light", "Honey", "Brown"]},
           {
             "name": "Top finish",
             "type": "integer",
             "default": 0,
             "min": 0,
             "max": 5,
-            "description": "0 light oak, 1 brown oak, 2 maple, 3 white, 4 grey, 5 black"
+            "choices": ["Light oak", "Brown oak", "Maple", "White", "Grey", "Black"]
           },
           {
             "name": "Wear",
