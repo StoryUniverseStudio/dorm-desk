@@ -35,14 +35,14 @@ Open `Dorm desk.blend`, select the **Dorm desk** empty and change its custom pro
 | Setting | What it does | Range |
 |---|---|---|
 | Width, Depth, Height | The size | 0.80 to 1.60 m, 0.45 to 0.80 m, 0.66 to 0.85 m |
-| Drawer side | Which side the drawers are on | Left or Right |
+| Drawer side | Which side the drawers are on | 0 left, 1 right |
 | Drawers | Side drawers. The bottom one is deeper | 2 to 4 |
 | Drawer 1 open to Drawer 4 open | How far each one is out, counted from the top | 0 to 0.45 m |
-| Pencil drawer | The slim one over your knees | On or Off |
+| Pencil drawer | The slim one over your knees | 0 off, 1 on |
 | Pencil drawer open | How far it's out | 0 to 0.45 m |
-| Pulls | Sloped tops for your fingers, or wire pulls | Finger grooves or Wire pulls |
-| Wood colour | The frame and drawers | Light, Honey or Brown |
-| Top finish | The laminate on top | Light oak, Brown oak, Maple, White, Grey or Black |
+| Pulls | Sloped tops for your fingers, or wire pulls | 0 finger grooves, 1 wire pulls |
+| Wood colour | The frame and drawers | 0 light, 1 honey, 2 brown |
+| Top finish | The laminate on top | 0 light oak, 1 brown oak, 2 maple, 3 white, 4 grey, 5 black |
 | Wear | Knocks and rubbed edges | 0 to 1 |
 
 - **There's no shelf unit** for the top.
@@ -110,6 +110,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.1:** settings with named choices are plain numbers again, with the names in the tooltip. In 2.1.0 they were menus, and Blender dropped the choices saved in files that link to the desk. Use this version instead
 - **2.1.0:** settings such as Drawer side and Top finish now show their choices by name. Ready-made versions built from the recipe record how far each drawer can move. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Dorm desk.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable desk looks and works the same. The old files and scripts are in version 1.1.0
 - **1.1.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Settings can now be changed where it is linked into another file. New **Shown** setting, which hides everything. It looks the same as before

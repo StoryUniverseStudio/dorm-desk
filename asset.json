@@ -4,7 +4,7 @@
   "name": "dorm-desk",
   "title": "Dorm desk",
   "description": "An adjustable university dorm desk for Blender, in oak with a laminate top and drawers that open.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-desk",
@@ -23,7 +23,7 @@
       "StoryUniverseStudio/wood-oak-varnished": "1.0.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.6.0",
+      "StoryUniverseStudio/asset-format": "1.6.1",
       "StoryUniverseStudio/drawer": "1.1.0",
       "StoryUniverseStudio/drawer-slide": "1.0.0",
       "StoryUniverseStudio/laminate": "1.0.0",
@@ -53,7 +53,15 @@
           },
           {"name": "Depth", "type": "number", "unit": "m", "default": 0.61, "min": 0.45, "max": 0.8},
           {"name": "Height", "type": "number", "unit": "m", "default": 0.762, "min": 0.66, "max": 0.85},
-          {"name": "Drawer side", "type": "integer", "default": 0, "min": 0, "max": 1, "choices": ["Left", "Right"]},
+          {
+            "name": "Drawer side",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "choices": ["Left", "Right"],
+            "description": "0 Left, 1 Right"
+          },
           {"name": "Drawers", "type": "integer", "default": 3, "min": 2, "max": 4, "description": "The bottom one is deeper"},
           {
             "name": "Drawer 1 open",
@@ -98,18 +106,35 @@
             "min": 0,
             "max": 1,
             "choices": ["Off", "On"],
-            "description": "The slim one over your knees"
+            "description": "The slim one over your knees. 0 off, 1 on"
           },
           {"name": "Pencil drawer open", "type": "number", "unit": "m", "default": 0.0, "min": 0.0, "max": 0.45},
-          {"name": "Pulls", "type": "integer", "default": 0, "min": 0, "max": 1, "choices": ["Finger grooves", "Wire pulls"]},
-          {"name": "Wood colour", "type": "integer", "default": 0, "min": 0, "max": 2, "choices": ["Light", "Honey", "Brown"]},
+          {
+            "name": "Pulls",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 1,
+            "choices": ["Finger grooves", "Wire pulls"],
+            "description": "0 Finger grooves, 1 Wire pulls"
+          },
+          {
+            "name": "Wood colour",
+            "type": "integer",
+            "default": 0,
+            "min": 0,
+            "max": 2,
+            "choices": ["Light", "Honey", "Brown"],
+            "description": "0 Light, 1 Honey, 2 Brown"
+          },
           {
             "name": "Top finish",
             "type": "integer",
             "default": 0,
             "min": 0,
             "max": 5,
-            "choices": ["Light oak", "Brown oak", "Maple", "White", "Grey", "Black"]
+            "choices": ["Light oak", "Brown oak", "Maple", "White", "Grey", "Black"],
+            "description": "0 Light oak, 1 Brown oak, 2 Maple, 3 White, 4 Grey, 5 Black"
           },
           {
             "name": "Wear",
