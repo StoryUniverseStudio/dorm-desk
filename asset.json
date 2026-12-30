@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.3.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
   "schema": 1,
   "name": "dorm-desk",
   "title": "Dorm desk",
   "description": "An adjustable university dorm desk for Blender, in oak with a laminate top and drawers that open.",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/dorm-desk",
@@ -23,6 +23,7 @@
       "StoryUniverseStudio/wood-oak-varnished": "1.0.0"
     },
     "build": {
+      "StoryUniverseStudio/asset-format": "1.4.0",
       "StoryUniverseStudio/drawer": "1.1.0",
       "StoryUniverseStudio/drawer-slide": "1.0.0",
       "StoryUniverseStudio/laminate": "1.0.0",
@@ -33,6 +34,7 @@
       "StoryUniverseStudio/wood-oak-varnished": "1.0.0"
     }
   },
+  "recipes": ["Dorm desk.json"],
   "interface": {
     "offers": [
       {
@@ -126,48 +128,6 @@
           },
           {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
         ]
-      }
-    ],
-    "ready_made": [
-      {"file": "Dorm desk - Hero.blend", "level": "Hero", "items": [{"name": "Dorm desk", "size": [1.067, 0.61, 0.762]}]},
-      {"file": "Dorm desk - Standard.blend", "level": "Standard", "items": [{"name": "Dorm desk", "size": [1.067, 0.61, 0.762]}]},
-      {"file": "Dorm desk open - Hero.blend", "level": "Hero", "items": [{"name": "Dorm desk open", "size": [1.067, 0.8972, 0.762]}]},
-      {"file": "Dorm desk - Background.blend", "level": "Background", "items": [{"name": "Dorm desk", "size": [1.067, 0.61, 0.762]}]},
-      {"file": "Dorm desk narrow - Hero.blend", "level": "Hero", "items": [{"name": "Dorm desk narrow", "size": [0.914, 0.61, 0.762]}]},
-      {
-        "file": "Dorm desk open - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Dorm desk open", "size": [1.067, 0.8972, 0.762]}]
-      },
-      {
-        "file": "Dorm desk narrow - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Dorm desk narrow", "size": [0.914, 0.61, 0.762]}]
-      },
-      {
-        "file": "Dorm desk open - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm desk open", "size": [1.067, 0.8972, 0.762]}]
-      },
-      {
-        "file": "Dorm desk with pulls - Hero.blend",
-        "level": "Hero",
-        "items": [{"name": "Dorm desk with pulls", "size": [1.067, 0.6312, 0.762]}]
-      },
-      {
-        "file": "Dorm desk narrow - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm desk narrow", "size": [0.914, 0.61, 0.762]}]
-      },
-      {
-        "file": "Dorm desk with pulls - Standard.blend",
-        "level": "Standard",
-        "items": [{"name": "Dorm desk with pulls", "size": [1.067, 0.6311, 0.762]}]
-      },
-      {
-        "file": "Dorm desk with pulls - Background.blend",
-        "level": "Background",
-        "items": [{"name": "Dorm desk with pulls", "size": [1.067, 0.6311, 0.762]}]
       }
     ]
   }

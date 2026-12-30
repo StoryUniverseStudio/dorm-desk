@@ -7,7 +7,7 @@ An adjustable university dorm desk for Blender, in oak with a laminate top and d
 - **Every drawer opens** on its own metal slides, with dovetailed corners inside
 - **Adjustable:** size, drawer side, number of drawers, handles and colours
 - **Every piece is separate:** top, edging, panels, drawers, slides, pulls and feet
-- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds, built when you need them
 - **CC0:** free for anything, with no credit needed
 
 ## Quick start
@@ -20,16 +20,9 @@ git clone https://github.com/StoryUniverseStudio/dorm-desk
 python3 asset-format/asset_tool.py fetch dorm-desk
 ```
 
-Then append the collection with the desk's name from the file you need. Each desk has Hero, Standard and Background files, such as `Dorm desk open - Standard.blend`.
+Then link or append the **Dorm desk** collection from `Dorm desk.blend`. It has no scripts inside.
 
-| Desk | Width | Faces: Hero, Standard, Background |
-|---|---|---|
-| Dorm desk | 107 cm (42 in) | 597,000, 51,000, 4,200 |
-| Dorm desk open | The same, with three drawers part-way out | 597,000, 51,000, 4,200 |
-| Dorm desk with pulls | 107 cm, honey oak, grey top, drawers on the right | 628,000, 53,000, 4,500 |
-| Dorm desk narrow | 91 cm (36 in), two drawers, no pencil drawer | 504,000, 40,000, 2,300 |
-
-They're 61 cm deep and 76 cm high. Move or turn one with its **Dorm desk** empty, which is at floor level. Made and tested in Blender 5.3. Older versions haven't been tested.
+Move or turn the desk with its **Dorm desk** empty, which is at floor level. Made and tested in Blender 5.3. Older versions haven't been tested.
 
 ![The desk with drawers open](images/open.jpg)
 
@@ -76,11 +69,25 @@ It's a common type of American university desk. The main size and the drawer siz
 
 ## Rebuilding it
 
-`python3 asset-format/asset_tool.py fetch dorm-desk --build` gets everything needed. Then, from this folder, run:
+You only need this if you change the design. The desk is described in one file, `Dorm desk.json`, which lists its settings, its parts and where each piece goes. There are no scripts here. The shared compiler in [asset-format](https://github.com/StoryUniverseStudio/asset-format) builds the Blender files from it:
 
 ```
-blender -b --factory-startup --python-exit-code 1 -P source/build.py
+python3 asset-format/asset_tool.py fetch dorm-desk --build
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "dorm-desk/Dorm desk.json" --make adjustable
 ```
+
+## Ready-made versions
+
+These are plain meshes that can't be adjusted, for finished scenes. They aren't stored here. Build one with `--make`, such as `--make "Dorm desk open:Standard"`, or leave out `--make` to build everything.
+
+| Desk | What it is | Faces: Hero, Standard, Background |
+|---|---|---|
+| Dorm desk | 107 cm (42 in) wide | 597,000, 51,000, 4,200 |
+| Dorm desk open | The same, with three drawers part-way out | 597,000, 51,000, 4,200 |
+| Dorm desk with pulls | 107 cm, honey oak, grey top, drawers on the right | 628,000, 53,000, 4,500 |
+| Dorm desk narrow | 91 cm (36 in), two drawers, no pencil drawer | 504,000, 40,000, 2,300 |
+
+How recipes work is explained in [RECIPES.md](https://github.com/StoryUniverseStudio/asset-format/blob/v1.4.0/RECIPES.md).
 
 Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
@@ -94,7 +101,7 @@ None. Nothing here uses any image files.
 
 This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
 
-- **What the AI did:** wrote the Blender Python scripts that generate the models and materials, rendered the previews and wrote this readme.
+- **What the AI did:** wrote the recipe, the parts and the program that builds it, rendered the previews and wrote this readme.
 - **What a person did:** directed the work, set the quality target and reviewed the results.
 
 ## Licence
@@ -103,5 +110,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.0.0:** now built from a recipe, `Dorm desk.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable desk looks and works the same. The old files and scripts are in version 1.1.0
 - **1.1.0:** links to its parts instead of holding copies, so it needs their folders beside it too. Settings can now be changed where it is linked into another file. New **Shown** setting, which hides everything. It looks the same as before
 - **1.0.0:** first version
