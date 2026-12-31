@@ -110,6 +110,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.2:** its file list names the newest version of every part, and its recipe passes the new check on moving parts. It looks and works the same as before
 - **2.1.1:** settings with named choices are plain numbers again, with the names in the tooltip. In 2.1.0 they were menus, and Blender dropped the choices saved in files that link to the desk. Use this version instead
 - **2.1.0:** settings such as Drawer side and Top finish now show their choices by name. Ready-made versions built from the recipe record how far each drawer can move. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Dorm desk.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The adjustable desk looks and works the same. The old files and scripts are in version 1.1.0
