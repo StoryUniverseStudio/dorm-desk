@@ -69,6 +69,9 @@
     "White powder coat": "powder-coat/Powder coat",
     "Black powder coat": "powder-coat/Powder coat"
   },
+  "places": [
+    {"name": "top front", "at": [0, "=-D/2", "=H"]}
+  ],
   "pieces": [
     {
       "name": "top",

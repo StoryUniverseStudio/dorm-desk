@@ -15,6 +15,7 @@ An assembly of separate objects that follow one control object. The pieces come 
 ## What to rely on
 
 - **Origin:** the **Dorm desk** empty is under the middle of the desk, at floor level. The front faces -Y.
+- **A place to write at:** `top front` is on top, at the middle of the front edge. It follows the height.
 - **Collections:** `Dorm desk`. Ready-made versions are named after themselves, such as `Dorm desk open`. The empty inside is always `Dorm desk`.
 - **The top surface** is at Height above the floor.
 - **Pieces:** `Dorm desk, <part>`, such as `Dorm desk, drawer 1`, `Dorm desk, pencil drawer` and `Dorm desk, top`.
